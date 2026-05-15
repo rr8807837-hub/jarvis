@@ -1,0 +1,92 @@
+==============================
+        JARVIS COMMANDS
+==============================
+
+Keyboard Shortcut:
+- Alt + J
+
+
+EXIT / SLEEP COMMANDS:
+- bye
+- goodbye
+- exit
+- quit
+
+
+WEB COMMANDS:
+YOUTUBE,,,
+- youtube
+- open youtube
+
+- search <anything> in youtube
+- search <anything> on youtube
+
+- play <anything> on youtube
+- play <anything> youtube
+
+- youtube <anything>
+
+GOOGLE,,,
+- google
+- open google
+
+- google <anything>
+- google search <anything>
+
+- search <anything> in google
+- search <anything> on google
+
+SEARCH,,,
+- search <anything>
+
+TIME COMMAND:
+- time
+
+
+SYSTEM COMMANDS:
+- shutdown
+- restart
+
+
+APPLICATION COMMAND:
+- chat gpt
+- chatgpt
+- open whatsapp
+- send "msg" to <contact name>
+
+MATH COMMANDS:
+- plus
+- minus
+- times
+- multiplied by
+- divide by
+- divided by
+- mod
+- power
+- to the power of
+Examples:
+- calculate 5 plus 5
+- 10 minus 2
+- 9 times 3
+- 10 divided by 2
+- 5 power 2
+- 2 to the power of 8
+- sqrt(16)
+- sin(1)
+- cos(1)
+- tan(1)
+- log(10)
+- log10(100)
+- factorial(5)
+- abs(-10)
+- round(3.56)
+
+
+
+
+
+
+
+
+
+
